@@ -1,0 +1,59 @@
+body {
+  margin: 0;
+  display: flex;
+  font-family: Arial;
+}
+
+#contacts {
+  width: 30%;
+  background: #ececec;
+  padding: 10px;
+}
+
+#contacts div {
+  padding: 10px;
+  margin: 5px;
+  background: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#chatBox {
+  width: 70%;
+  height: 90vh;
+  padding: 10px;
+  overflow-y: scroll;
+  background: #d6f5ff;
+}
+
+.me {
+  background: #4facfe;
+  padding: 8px;
+  margin: 5px;
+  color: white;
+  border-radius: 10px;
+  margin-left: auto;
+  width: fit-content;
+}
+
+.other {
+  background: white;
+  padding: 8px;
+  margin: 5px;
+  border-radius: 10px;
+  width: fit-content;
+}
+
+#sendBox {
+  width: 70%;
+  display: flex;
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  background: white;
+  padding: 10px;
+}
+
+#sendBox input {
+  flex: 1;
+}
